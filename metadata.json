@@ -1,0 +1,6 @@
+{
+  "name": "AI Test Generator and Study Suite",
+  "description": "An integrated cognitive learning platform featuring an AI bilingual vocabulary studio, step-by-step math solver, and customized diagnostic assessments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
